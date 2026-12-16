@@ -1,13 +1,27 @@
-# Olá, eu sou o Matheus
+## Olá, eu sou o Matheus 👋
 
-Sou estudante de Ciência da Computação na UNA e tenho foco em desenvolvimento back-end, principalmente com Python.
+Crio **sites e landing pages para pequenos negócios**: restaurantes, lojas, salões e
+prestadores de serviço que ainda vivem só do Instagram e do WhatsApp.
+Estudante de **Sistemas de Informação**.
 
-Meu principal projeto hoje é o **BotGen**, um assistente de atendimento pelo WhatsApp para pequenos negócios, como barbearias e clínicas. Ele responde os clientes com IA, direciona para uma página de agendamento e oferece ao dono um painel com horários, lembretes automáticos e pagamento via PIX. Quando necessário, um atendente assume a conversa no lugar do bot. O projeto também segue a LGPD, com aviso de uso de IA e exclusão de dados a pedido do cliente.
+- Sites rápidos, pensados primeiro para o celular
+- Botão de WhatsApp, mapa, cardápio/serviços e fotos do próprio negócio
+- Publicação com HTTPS e cabeçalhos de segurança
+- Back-end em Python/FastAPI quando o projeto precisa de mais (agendamento, painel, banco de dados)
 
-Desenvolvi a aplicação com FastAPI, PostgreSQL, SQLAlchemy e Evolution API, hospedada no Railway. O código é privado, mas apresento o projeto com prazer a quem tiver interesse.
+### Portfólio
+**[matheus-silva-sites.pages.dev](https://matheus-silva-sites.pages.dev)**: três sites completos, cada um para um tipo de negócio
+(restaurante, barbearia e estúdio de pilates).
 
-Gosto de construir soluções que resolvem problemas reais de quem está do outro lado, e busco uma oportunidade de estágio em desenvolvimento back-end.
+### Projetos
+- **BotGen**: assistente de WhatsApp com IA para agendamentos de pequenos negócios. Responde
+  clientes, leva para a página de agendamento, envia lembretes e recebe por PIX. Painel do dono e
+  atendimento humano quando precisa. Segue a LGPD.
+  *FastAPI · PostgreSQL · SQLAlchemy · Evolution API · Railway* (código privado, mostro em conversa)
+- **Curso de HTML e CSS**: exercícios e desafios de base de front-end.
 
-**Tecnologias:** Python · FastAPI · PostgreSQL · SQLAlchemy · JavaScript · HTML/CSS · Git
+### Tecnologias
+HTML · CSS · JavaScript · Python · FastAPI · PostgreSQL · SQLAlchemy · Git
 
-**Contato:** https://www.linkedin.com/in/matheus-silva-57a596431
+### Contato
+Projetos de site ou vaga de estágio: [LinkedIn](https://www.linkedin.com/in/matheus-silva-57a596431)
